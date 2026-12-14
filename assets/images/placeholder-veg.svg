@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="20" fill="#F1F8F4"/>
+  <circle cx="200" cy="145" r="72" fill="#DCFCE7"/>
+  <path d="M200 95C175 95 155 118 155 148C155 178 175 200 200 200C225 200 245 178 245 148C245 118 225 95 200 95Z" fill="#22C55E"/>
+  <path d="M200 95C200 80 212 68 226 68C226 84 214 95 200 95Z" fill="#15803D"/>
+  <path d="M200 95C192 84 178 78 168 82C174 94 188 99 200 95Z" fill="#16A34A"/>
+  <text x="200" y="242" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#166534">Shantilal &amp; Son's</text>
+</svg>

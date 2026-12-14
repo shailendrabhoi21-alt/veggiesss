@@ -1,0 +1,14 @@
+# OS & editor files
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# Runtime logs & temp files
+*.log
+*.tmp
+
+# Uploaded product images at runtime (keep directory)
+uploads/products/*
+!uploads/products/.gitkeep
